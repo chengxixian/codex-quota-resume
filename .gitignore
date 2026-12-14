@@ -1,0 +1,20 @@
+# Local app data: config, state, logs and other private/runtime files
+data/
+demo-preview/
+test-artifacts/
+verification/
+*.log
+*.tmp
+
+# Build outputs and local tooling state
+/CodexQuotaResume.exe
+/mock-codex.exe
+bin/
+obj/
+.vs/
+*.user
+
+# OS / editor
+.DS_Store
+Thumbs.db
+__pycache__/
